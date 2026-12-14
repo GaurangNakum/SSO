@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="92.5 Purity and Hallmarking Quality Standards">
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfc07d"/>
+      <stop offset="100%" stop-color="#9e7835"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="400" rx="16" fill="#181c24"/>
+  <rect x="24" y="24" width="512" height="352" rx="12" fill="none" stroke="#2f3747" stroke-width="1.5"/>
+
+  <!-- Central Purity Stamp -->
+  <circle cx="280" cy="178" r="96" fill="#202632" stroke="url(#seal)" stroke-width="3"/>
+  <circle cx="280" cy="178" r="82" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="280" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#metal)">925</text>
+  <text x="280" y="200" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#dfc07d" letter-spacing="3">STERLING SILVER</text>
+  <text x="280" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8" letter-spacing="2">92.5% AG • 7.5% ALLOY</text>
+
+  <!-- Bottom Assay Bars -->
+  <rect x="70" y="304" width="124" height="42" rx="8" fill="#222936" stroke="#334155"/>
+  <text x="132" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0">XRF TESTED</text>
+
+  <rect x="218" y="304" width="124" height="42" rx="8" fill="#222936" stroke="#334155"/>
+  <text x="280" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0">HALLMARKED</text>
+
+  <rect x="366" y="304" width="124" height="42" rx="8" fill="#222936" stroke="#334155"/>
+  <text x="428" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0">NICKEL FREE</text>
+</svg>

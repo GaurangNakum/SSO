@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="92.5 Sterling Silver Idols and Gift Articles Placeholder">
+  <defs>
+    <linearGradient id="idolGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#eef1f6"/>
+  <rect x="132" y="198" width="136" height="22" rx="6" fill="#475569"/>
+  <rect x="148" y="182" width="104" height="18" rx="4" fill="#94a3b8"/>
+  <path d="M200,66 C225,66 244,88 244,116 C244,142 228,162 228,182 L172,182 C172,162 156,142 156,116 C156,88 175,66 200,66 Z" fill="url(#idolGrad)" stroke="#475569" stroke-width="2"/>
+  <circle cx="200" cy="96" r="16" fill="#e2e8f0" stroke="#b89452" stroke-width="2"/>
+  <text x="200" y="268" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#525b6a" letter-spacing="2">925 IDOLS &amp; GIFT ARTICLES</text>
+</svg>

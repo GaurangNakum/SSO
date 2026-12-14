@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="92.5 Sterling Silver Manufacturing Showcase">
+  <defs>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f6f9"/>
+      <stop offset="45%" stop-color="#c3cbd6"/>
+      <stop offset="100%" stop-color="#7c8798"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e4c98b"/>
+      <stop offset="100%" stop-color="#a8803c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#11141a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="420" rx="16" fill="#151921"/>
+  <circle cx="280" cy="200" r="185" fill="url(#glow)"/>
+  <circle cx="280" cy="200" r="148" fill="none" stroke="#2d3545" stroke-width="1" stroke-dasharray="5 6"/>
+  <circle cx="280" cy="200" r="118" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.65"/>
+
+  <!-- Sterling Ring Silhouette -->
+  <ellipse cx="280" cy="215" rx="74" ry="52" fill="none" stroke="url(#silverGrad)" stroke-width="18"/>
+  <ellipse cx="280" cy="215" rx="74" ry="52" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+
+  <!-- Crown Facet -->
+  <polygon points="280,104 314,136 296,162 264,162 246,136" fill="url(#silverGrad)" stroke="#ffffff" stroke-width="1.5"/>
+  <polygon points="280,104 296,162 264,162" fill="#ffffff" opacity="0.35"/>
+
+  <!-- Hallmark Seal -->
+  <rect x="205" y="302" width="150" height="44" rx="22" fill="#1d232e" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <text x="280" y="329" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#e4c98b" letter-spacing="2">925 HALLMARK</text>
+
+  <!-- Corner Tech Marks -->
+  <text x="28" y="38" font-family="system-ui, sans-serif" font-size="11" fill="#8b95a7" letter-spacing="2">TEMPLATE VISUAL • 92.5 AG</text>
+  <text x="532" y="392" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#8b95a7" letter-spacing="1">OEM / ODM WHOLESALE</text>
+</svg>

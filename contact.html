@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sterling Demo 925 | Contact Us</title>
+  <title>SSO Corporation | Contact Us</title>
+  <link rel="icon" type="image/jpeg" href="SSO_IMGS/SSO_LOGO.jpeg">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <!-- Sticky Responsive Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-mark">925</span>
+        <span class="brand-logo">
+          <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+        </span>
         <span class="brand-text">
-          <span class="brand-name">Sterling Demo</span>
-          <span class="brand-sub">Silver Manufacturing</span>
+          <span class="brand-name">SSO Corporation</span>
+          <span class="brand-sub">92.5 Silver Manufacturing</span>
         </span>
       </a>
 
@@ -27,12 +32,28 @@
       </label>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">About &amp; 92.5 Purity</a>
-        <a href="collection.html">Collection Gallery</a>
-        <a href="bulk-order.html">Bulk / Custom Order</a>
-        <a href="contact.html" class="active">Contact Us</a>
-        <a href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20get%20in%20touch%20with%20your%20wholesale%20team." class="btn btn-primary btn-sm header-cta" target="_blank" rel="noopener">Quick WhatsApp</a>
+        <div class="drawer-header">
+          <a href="index.html" class="drawer-logo-link" aria-label="SSO Corporation Home">
+            <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+            <span class="drawer-brand-name">SSO Corporation</span>
+          </a>
+        </div>
+        <div class="nav-group nav-left">
+          <a href="index.html">Home</a>
+          <a href="about.html">About &amp; 92.5 Purity</a>
+          <a href="collection.html">Collections</a>
+        </div>
+        <div class="nav-group nav-right">
+          <a href="bulk-order.html">Bulk / Custom Order</a>
+          <a href="contact.html" class="active">Contact Us</a>
+        </div>
+        <div class="drawer-footer">
+          <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="drawer-powered-by">
+            <span>Created by</span>
+            <img src="SSO_IMGS/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+            <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+          </a>
+        </div>
       </nav>
       <label for="nav-toggle" class="nav-backdrop" aria-hidden="true"></label>
     </div>
@@ -49,7 +70,8 @@
         </div>
         <h1>Contact Us</h1>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dummy factory address, phone links, embedded map location, and direct inquiry form.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dummy factory address, phone links, embedded map
+          location, and direct inquiry form.
         </p>
       </div>
     </section>
@@ -81,34 +103,32 @@
             <div class="info-box">
               <h3>Email Address</h3>
               <p>
-                Sales: <a href="mailto:sales@example-silver.com">sales@example-silver.com</a><br>
-                Support: <a href="mailto:info@example-silver.com">info@example-silver.com</a>
+                Sales: <a href="mailto:sales@ssocorporation.com">sales@ssocorporation.com</a><br>
+                Support: <a href="mailto:info@ssocorporation.com">info@ssocorporation.com</a>
               </p>
-            </div>
-
-            <div class="info-box">
-              <h3>Business Hours</h3>
-              <p>Monday – Saturday: 10:00 AM – 7:00 PM (Sunday Closed)</p>
             </div>
           </div>
 
           <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px;">
             <a href="tel:+910000000000" class="btn btn-dark">Call Now</a>
-            <a href="https://wa.me/910000000000?text=Hello%2C%20I%20am%20contacting%20you%20from%20your%20website%20Contact%20page." class="btn btn-whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a href="https://wa.me/910000000000?text=Hello%2C%20I%20am%20contacting%20you%20from%20your%20website%20Contact%20page."
+              class="btn btn-whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
           </div>
         </div>
 
         <div class="form-card">
           <h3 style="margin-bottom: 18px;">Direct Inquiry Form</h3>
-          <form action="#contact-submitted" method="get">
+          <form id="contact-whatsapp-form" action="#contact-submitted" method="get">
             <div class="form-group">
               <label for="contact-name">Full Name *</label>
-              <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g. Sample Name" required>
+              <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g. Sample Name"
+                required>
             </div>
 
             <div class="form-group">
               <label for="contact-phone">Phone / WhatsApp Number *</label>
-              <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+91 00000 00000" required>
+              <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+91 00000 00000"
+                required>
             </div>
 
             <div class="form-group">
@@ -118,13 +138,15 @@
 
             <div class="form-group">
               <label for="contact-message">Message / Inquiry *</label>
-              <textarea id="contact-message" name="message" class="form-control" placeholder="Lorem ipsum dolor sit amet, write your dummy inquiry message here..." required></textarea>
+              <textarea id="contact-message" name="message" class="form-control" maxlength="350"
+                placeholder="Write your inquiry message here (max 350 characters)..." required></textarea>
+              <small class="char-hint"><span id="contact-char-count">0</span> / 350 characters</small>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
 
             <div id="contact-submitted" class="form-notice">
-              <strong>Static Template Preview:</strong> Form validation passed! Connect a static form service or WhatsApp redirect when deploying for a live business.
+              <strong>Opening WhatsApp:</strong> Your inquiry is ready to send to +91 00000 00000 via WhatsApp.
             </div>
           </form>
         </div>
@@ -141,11 +163,9 @@
         </div>
 
         <div class="map-frame">
-          <iframe
-            title="Dummy Factory Location Map"
+          <iframe title="Dummy Factory Location Map"
             src="https://maps.google.com/maps?q=Zaveri%20Bazaar%20Mumbai&t=&z=14&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
       </div>
@@ -157,14 +177,17 @@
     <div class="container footer-grid">
       <div>
         <a href="index.html" class="brand" style="margin-bottom: 14px;">
-          <span class="brand-mark">925</span>
+          <span class="brand-logo">
+            <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+          </span>
           <span class="brand-text">
-            <span class="brand-name" style="color: #ffffff;">Sterling Demo</span>
-            <span class="brand-sub">Silver Manufacturing</span>
+            <span class="brand-name" style="color: #ffffff;">SSO Corporation</span>
+            <span class="brand-sub">ssocorporation.com</span>
           </span>
         </a>
         <p style="font-size: 0.9rem; max-width: 340px;">
-          Precision-crafted 92.5 sterling silver jewellery and articles manufactured for wholesale buyers, retail showrooms, and export partners.
+          Precision-crafted 92.5 sterling silver jewellery and articles manufactured for wholesale buyers, retail
+          showrooms, and export partners.
         </p>
         <div class="social-row" aria-label="Social Media Links">
           <a href="#instagram" class="social-pill" aria-label="Instagram">Instagram</a>
@@ -181,6 +204,8 @@
           <li><a href="collection.html">Collection Gallery</a></li>
           <li><a href="bulk-order.html">Bulk / Custom Order</a></li>
           <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
 
@@ -189,24 +214,84 @@
         <ul class="footer-links">
           <li>Mumbai, Maharashtra, India</li>
           <li><a href="tel:+910000000000">Phone: +91 00000 00000</a></li>
-          <li><a href="mailto:sales@example-silver.com">Email: sales@example-silver.com</a></li>
-          <li>Hours: Mon – Sat, 10:00 AM – 7:00 PM</li>
+          <li><a href="mailto:sales@ssocorporation.com">Email: sales@ssocorporation.com</a></li>
         </ul>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <span>&copy; 2026 Sterling Demo. All rights reserved.</span>
+      <span>&copy; 2026 SSO Corporation &bull; All rights reserved.</span>
+      <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="powered-by">
+        <span>Created by</span>
+        <img src="SSO_IMGS/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+        <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+      </a>
     </div>
   </footer>
 
   <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20connect%20with%20your%2092.5%20Sterling%20Silver%20office." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20connect%20with%20your%2092.5%20Sterling%20Silver%20office."
+    class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.72-.17 1.4z"/>
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.72-.17 1.4z" />
     </svg>
     <span>WhatsApp</span>
   </a>
 
+  <script>
+    (function () {
+      var form = document.getElementById("contact-whatsapp-form");
+      var messageInput = document.getElementById("contact-message");
+      var charCount = document.getElementById("contact-char-count");
+      var notice = document.getElementById("contact-submitted");
+      var whatsappPhone = "910000000000";
+
+      if (!form || !messageInput || !charCount) return;
+
+      function updateCount() {
+        if (messageInput.value.length > 350) {
+          messageInput.value = messageInput.value.slice(0, 350);
+        }
+        charCount.textContent = String(messageInput.value.length);
+      }
+
+      messageInput.addEventListener("input", updateCount);
+      updateCount();
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+
+        var name = document.getElementById("contact-name").value.trim();
+        var phone = document.getElementById("contact-phone").value.trim();
+        var email = document.getElementById("contact-email").value.trim();
+        var message = messageInput.value.trim().slice(0, 350);
+
+        var lines = [
+          "Hello SSO Corporation,",
+          "",
+          "Name: " + name,
+          "Phone: " + phone
+        ];
+        if (email) {
+          lines.push("Email: " + email);
+        }
+        lines.push("Inquiry: " + message);
+
+        var apiUrl = "https://api.whatsapp.com/send?phone=" + whatsappPhone + "&text=" + encodeURIComponent(lines.join("\n"));
+        if (notice) {
+          notice.classList.add("is-visible");
+        }
+
+        var win = window.open(apiUrl, "_blank", "noopener");
+        if (!win) {
+          window.location.href = apiUrl;
+        }
+      });
+    })();
+  </script>
+
 </body>
+
 </html>

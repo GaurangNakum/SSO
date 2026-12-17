@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sterling Demo 925 | Home — Standard Static Catalogue Template</title>
+  <title>SSO Corporation | 92.5 Sterling Silver Manufacturing</title>
+  <link rel="icon" type="image/jpeg" href="SSO_IMGS/SSO_LOGO.jpeg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,10 +13,12 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-mark">925</span>
+        <span class="brand-logo">
+          <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+        </span>
         <span class="brand-text">
-          <span class="brand-name">Sterling Demo</span>
-          <span class="brand-sub">Silver Manufacturing</span>
+          <span class="brand-name">SSO Corporation</span>
+          <span class="brand-sub">92.5 Silver Manufacturing</span>
         </span>
       </a>
 
@@ -27,12 +30,28 @@
       </label>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About &amp; 92.5 Purity</a>
-        <a href="collection.html">Collection Gallery</a>
-        <a href="bulk-order.html">Bulk / Custom Order</a>
-        <a href="contact.html">Contact Us</a>
-        <a href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%2092.5%20Sterling%20Silver%20wholesale%20orders." class="btn btn-primary btn-sm header-cta" target="_blank" rel="noopener">Quick WhatsApp</a>
+        <div class="drawer-header">
+          <a href="index.html" class="drawer-logo-link" aria-label="SSO Corporation Home">
+            <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+            <span class="drawer-brand-name">SSO Corporation</span>
+          </a>
+        </div>
+        <div class="nav-group nav-left">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About &amp; 92.5 Purity</a>
+          <a href="collection.html">Collections</a>
+        </div>
+        <div class="nav-group nav-right">
+          <a href="bulk-order.html">Bulk / Custom Order</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="drawer-footer">
+          <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="drawer-powered-by">
+            <span>Created by</span>
+            <img src="SSO_IMGS/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+            <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+          </a>
+        </div>
       </nav>
       <label for="nav-toggle" class="nav-backdrop" aria-hidden="true"></label>
     </div>
@@ -139,8 +158,8 @@
 
         <div class="grid-3">
           <article class="card">
-            <div class="product-thumb">
-              <img src="images/cat-rings.svg" alt="92.5 Sterling Silver Rings" width="400" height="300" loading="lazy">
+            <div class="product-thumb thumb-photo">
+              <img src="images/20.webp" alt="92.5 Sterling Silver Rings" width="1200" height="900" loading="lazy">
             </div>
             <div class="card-body">
               <span class="sku-badge">Category 01</span>
@@ -153,8 +172,8 @@
           </article>
 
           <article class="card">
-            <div class="product-thumb">
-              <img src="images/cat-anklets.svg" alt="92.5 Sterling Silver Anklets and Payal" width="400" height="300" loading="lazy">
+            <div class="product-thumb thumb-photo">
+              <img src="images/16.webp" alt="92.5 Sterling Silver Anklets and Payal" width="1200" height="900" loading="lazy">
             </div>
             <div class="card-body">
               <span class="sku-badge">Category 02</span>
@@ -167,8 +186,8 @@
           </article>
 
           <article class="card">
-            <div class="product-thumb">
-              <img src="images/cat-chains.svg" alt="92.5 Sterling Silver Chains" width="400" height="300" loading="lazy">
+            <div class="product-thumb thumb-photo">
+              <img src="images/10.webp" alt="92.5 Sterling Silver Chains" width="1200" height="900" loading="lazy">
             </div>
             <div class="card-body">
               <span class="sku-badge">Category 03</span>
@@ -245,10 +264,12 @@
     <div class="container footer-grid">
       <div>
         <a href="index.html" class="brand" style="margin-bottom: 14px;">
-          <span class="brand-mark">925</span>
+          <span class="brand-logo">
+            <img src="SSO_IMGS/SSO_LOGO.jpeg" alt="SSO Corporation Logo" width="1231" height="1278">
+          </span>
           <span class="brand-text">
-            <span class="brand-name" style="color: #ffffff;">Sterling Demo</span>
-            <span class="brand-sub">Silver Manufacturing</span>
+            <span class="brand-name" style="color: #ffffff;">SSO Corporation</span>
+            <span class="brand-sub">ssocorporation.com</span>
           </span>
         </a>
         <p style="font-size: 0.9rem; max-width: 340px;">
@@ -269,6 +290,8 @@
           <li><a href="collection.html">Collection Gallery</a></li>
           <li><a href="bulk-order.html">Bulk / Custom Order</a></li>
           <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
 
@@ -277,14 +300,18 @@
         <ul class="footer-links">
           <li>Mumbai, Maharashtra, India</li>
           <li><a href="tel:+910000000000">Phone: +91 00000 00000</a></li>
-          <li><a href="mailto:sales@example-silver.com">Email: sales@example-silver.com</a></li>
-          <li>Hours: Mon – Sat, 10:00 AM – 7:00 PM</li>
+          <li><a href="mailto:sales@ssocorporation.com">Email: sales@ssocorporation.com</a></li>
         </ul>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <span>&copy; 2026 Sterling Demo. All rights reserved.</span>
+      <span>&copy; 2026 SSO Corporation &bull; All rights reserved.</span>
+      <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="powered-by">
+        <span>Created by</span>
+        <img src="SSO_IMGS/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+        <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+      </a>
     </div>
   </footer>
 

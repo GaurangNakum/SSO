@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Handcrafted Silver Bracelets and Kadas">
+  <defs>
+    <linearGradient id="cuff" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="accentSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0f1b33"/>
+  <circle cx="200" cy="142" r="108" fill="none" stroke="#253659" stroke-width="1" stroke-dasharray="4 5"/>
+  <ellipse cx="200" cy="142" rx="84" ry="52" fill="none" stroke="url(#cuff)" stroke-width="18"/>
+  <ellipse cx="200" cy="142" rx="84" ry="52" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.5"/>
+  <rect x="180" y="185" width="40" height="16" rx="4" fill="url(#accentSilver)" stroke="#64748b" stroke-width="1.5"/>
+  <text x="200" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd2dd" letter-spacing="2">SILVER BRACELETS &amp; KADAS</text>
+</svg>

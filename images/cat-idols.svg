@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Silver Idols and Ceremonial Gift Articles">
+  <defs>
+    <linearGradient id="idolGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="idolSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0f1b33"/>
+  <circle cx="200" cy="138" r="106" fill="none" stroke="#253659" stroke-width="1" stroke-dasharray="4 5"/>
+  <rect x="132" y="198" width="136" height="20" rx="6" fill="#334155"/>
+  <rect x="148" y="182" width="104" height="16" rx="4" fill="#64748b"/>
+  <path d="M200,66 C225,66 244,88 244,116 C244,142 228,162 228,182 L172,182 C172,162 156,142 156,116 C156,88 175,66 200,66 Z" fill="url(#idolGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="200" cy="96" r="16" fill="#e2e8f0" stroke="url(#idolSilver)" stroke-width="2"/>
+  <text x="200" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd2dd" letter-spacing="2">SILVER IDOLS &amp; GIFT ARTICLES</text>
+</svg>
